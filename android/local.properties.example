@@ -1,0 +1,6 @@
+# Copy this file to android/local.properties to override backend URLs if needed.
+# NEVER put GEMINI_API_KEY in this file or inside the Android APK.
+# sdk.dir=/path/to/Android/Sdk
+
+ANAYA_BACKEND_HTTP_URL=https://ais-pre-m3dcvkinstxt4cthbp34zr-1050245777128.asia-southeast1.run.app
+ANAYA_BACKEND_WS_URL=wss://ais-pre-m3dcvkinstxt4cthbp34zr-1050245777128.asia-southeast1.run.app/ws/live

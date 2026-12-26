@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keep class okhttp3.** { *; }
+-keep interface okhttp3.** { *; }
+-keep class com.naman.anaya.actions.** { *; }
+-keep class com.naman.anaya.network.** { *; }

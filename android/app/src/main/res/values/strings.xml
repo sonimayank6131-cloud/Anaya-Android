@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ANAYA</string>
+    <string name="voice_channel_name">ANAYA Voice Session</string>
+    <string name="voice_channel_desc">Shown while ANAYA is actively listening during a live conversation.</string>
+    <string name="notification_listening_title">ANAYA is listening</string>
+    <string name="notification_listening_text">Active Hindi voice session for Naman</string>
+    <string name="notification_stop_action">Stop listening</string>
+</resources>
